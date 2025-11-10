@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", function () {
   });
   //hero content
   var typed = new Typed(".role", {
-    strings: ["MERN stack Developer.", "Technology Enthusiast."],
+    strings: ["Python Developer.", "Technology Enthusiast."],
     typeSpeed: 100,
     backSpeed: 100,
     backDelay: 1000,
